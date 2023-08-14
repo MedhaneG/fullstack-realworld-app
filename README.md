@@ -1,48 +1,27 @@
 # Fullstack RealWorld App
 
-A full-stack implementation of the [RealWorld](https://github.com/gothinkster/realworld) spec.
-
-## Architecture
-- **Monorepo** with npm workspaces
-- **Backend**: Express + TypeScript + Knex + PostgreSQL
-- **Frontend**: React + TypeScript + Vite + TanStack Query + Zustand
-- **Shared**: Common types and validation logic
+A full-stack application following the [RealWorld](https://github.com/gothinkster/realworld) spec.
+Backend: Node.js/Express + PostgreSQL. Frontend: React + TypeScript.
 
 ## Features
-- User registration and authentication (JWT)
-- Create/Read/Update/Delete articles
+- User authentication (JWT)
+- CRUD articles with tags
 - Comments on articles
-- Follow users
-- Favorite articles
-- Tag-based filtering
-- Paginated feeds (global + personal)
+- Follow users / Favorite articles
+- Global and personal feed
+- Pagination and filtering
 
-## Getting Started
+## Monorepo Structure
+```
+packages/
+  backend/   - Express API server
+  frontend/  - React SPA
+  shared/    - Shared types and utilities
+```
+
+## Quick Start
 ```bash
-# Install all dependencies
 npm install
-
-# Start PostgreSQL (via Docker)
-docker-compose up db -d
-
-# Run migrations
-npm run migrate -w backend
-
-# Seed demo data
-npm run seed -w backend
-
-# Start dev servers (backend :4000, frontend :3000)
-npm run dev
-```
-
-## Testing
-```bash
-npm run test           # Run all tests
-npm run test -w backend   # Backend only
-npm run test -w frontend  # Frontend only
-```
-
-## Docker
-```bash
-docker-compose up      # Start full stack
+npm run dev        # starts both backend and frontend
+npm run test       # runs all tests
 ```
