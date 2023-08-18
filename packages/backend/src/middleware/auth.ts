@@ -33,4 +33,3 @@ export function optionalAuth(req: AuthRequest, res: Response, next: NextFunction
   }
   next();
 }
-
