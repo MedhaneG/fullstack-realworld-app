@@ -1,0 +1,10 @@
+body { font-family: 'Source Sans Pro', sans-serif; }
+.navbar { padding: 1rem 0; background: #fff; border-bottom: 1px solid #e5e5e5; }
+.navbar-brand { font-size: 1.5rem; font-weight: bold; color: #5cb85c; }
+.banner { background: #5cb85c; color: #fff; padding: 2rem; text-align: center; }
+.banner h1 { font-size: 3rem; }
+.article-preview { border-bottom: 1px solid #e5e5e5; padding: 1.5rem 0; }
+.tag-pill { display: inline-block; padding: 2px 8px; border: 1px solid #ddd; border-radius: 10rem; font-size: 0.8rem; margin-right: 4px; cursor: pointer; }
+.tag-pill.active { background: #5cb85c; color: #fff; border-color: #5cb85c; }
+.btn-primary { background: #5cb85c; border-color: #5cb85c; }
+.form-control { display: block; width: 100%; padding: 0.75rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 4px; }
