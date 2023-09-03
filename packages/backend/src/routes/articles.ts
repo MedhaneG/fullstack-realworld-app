@@ -58,3 +58,4 @@ function formatArticle(row: any) {
     favorited: false, favoritesCount: 0,
   };
 }
+
