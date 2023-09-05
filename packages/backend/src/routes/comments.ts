@@ -36,3 +36,4 @@ commentRouter.delete('/:id', requireAuth, async (req: AuthRequest, res, next) =>
     res.sendStatus(204);
   } catch (e) { next(e); }
 });
+
