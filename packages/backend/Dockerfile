@@ -7,3 +7,4 @@ RUN npm ci --workspace=backend
 RUN npm run build -w shared
 EXPOSE 4000
 CMD ["npm", "run", "start", "-w", "backend"]
+
