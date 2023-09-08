@@ -34,3 +34,4 @@ export interface ArticleListResponse {
   articles: Article[];
   articlesCount: number;
 }
+
