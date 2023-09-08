@@ -59,3 +59,5 @@ function formatArticle(row: any) {
   };
 }
 
+
+// Sanitization
