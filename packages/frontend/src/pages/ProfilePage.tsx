@@ -22,3 +22,4 @@ export function ProfilePage() {
     </div>
   );
 }
+
