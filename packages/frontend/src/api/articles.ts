@@ -13,3 +13,4 @@ export const articlesApi = {
   favorite: (slug: string) => api.post(`/articles/${slug}/favorite`).then(r => r.data),
   unfavorite: (slug: string) => api.delete(`/articles/${slug}/favorite`).then(r => r.data),
 };
+
