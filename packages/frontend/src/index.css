@@ -8,3 +8,5 @@ body { font-family: 'Source Sans Pro', sans-serif; }
 .tag-pill.active { background: #5cb85c; color: #fff; border-color: #5cb85c; }
 .btn-primary { background: #5cb85c; border-color: #5cb85c; }
 .form-control { display: block; width: 100%; padding: 0.75rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 4px; }
+
+@media (max-width: 768px) { .container { padding: 0 1rem; } }
