@@ -30,3 +30,5 @@ authRouter.post('/', async (req, res, next) => {
     res.status(201).json({ user: { email: user.email, username: user.username, bio: user.bio, image: user.image, token } });
   } catch (e) { next(e); }
 });
+
+// Rate limiting
